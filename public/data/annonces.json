@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-06T14:43:16.094Z",
+  "miseAJour": "2026-12-07T17:36:14.137Z",
   "sources": [
     {
       "nom": "Notaires Colmar-Metz (68)",
@@ -11,7 +11,7 @@
       "nom": "Notaires Colmar-Metz (67)",
       "url": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "ok": true,
-      "nb": 4
+      "nb": 1
     },
     {
       "nom": "Notaires Colmar-Metz (57)",
@@ -86,7 +86,7 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/09/appartement-colmar-6aad021f97d57.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
-      "derniereVue": "2026-12-06T14:43:16.094Z",
+      "derniereVue": "2026-12-07T17:36:14.137Z",
       "active": true
     },
     {
@@ -112,7 +112,7 @@
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
       "derniereVue": "2026-12-06T14:43:16.094Z",
-      "active": true
+      "active": false
     },
     {
       "id": "cir-colmar-metz-l5xosq",
@@ -133,7 +133,7 @@
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
       "derniereVue": "2026-12-06T14:43:16.094Z",
-      "active": true
+      "active": false
     },
     {
       "id": "cir-colmar-metz-tj96xy",
@@ -158,7 +158,7 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/10/maison-mulhouse-6abfa72c40ccf.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
-      "derniereVue": "2026-12-06T14:43:16.094Z",
+      "derniereVue": "2026-12-07T17:36:14.137Z",
       "active": true
     },
     {
@@ -181,7 +181,7 @@
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
       "derniereVue": "2026-12-06T14:43:16.094Z",
-      "active": true
+      "active": false
     },
     {
       "id": "cir-colmar-metz-6w744l",
@@ -199,7 +199,7 @@
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-11-12T14:00:42.292Z",
       "derniereVue": "2026-12-06T14:43:16.094Z",
-      "active": true
+      "active": false
     },
     {
       "id": "cir-colmar-metz-19d5a9r",
@@ -224,7 +224,25 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/10/maison-mulhouse.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
-      "derniereVue": "2026-12-06T14:43:16.094Z",
+      "derniereVue": "2026-12-07T17:36:14.137Z",
+      "active": true
+    },
+    {
+      "id": "cir-colmar-metz-svv59r",
+      "source": "cir-colmar-metz",
+      "departement": "67",
+      "titre": "Maison habitation - Molsheim",
+      "typeBien": "Maison habitation",
+      "commune": "Molsheim",
+      "adresse": "36 Rue des Romains",
+      "miseAPrix": 108000,
+      "dateVente": "2026-12-15T14:00",
+      "visites": [],
+      "occupation": "inconnu",
+      "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/maison-molsheim.pdf",
+      "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
+      "premiereVue": "2026-12-07T17:36:14.137Z",
+      "derniereVue": "2026-12-07T17:36:14.137Z",
       "active": true
     }
   ]
