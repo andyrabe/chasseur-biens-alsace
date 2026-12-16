@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-16T01:36:33.110Z",
+  "miseAJour": "2026-12-16T16:20:12.711Z",
   "sources": [
     {
       "nom": "Notaires Colmar-Metz (68)",
@@ -11,7 +11,7 @@
       "nom": "Notaires Colmar-Metz (67)",
       "url": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "ok": true,
-      "nb": 1
+      "nb": 3
     },
     {
       "nom": "Notaires Colmar-Metz (57)",
@@ -86,7 +86,7 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/09/appartement-colmar-6aad021f97d57.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
-      "derniereVue": "2026-12-16T01:36:33.110Z",
+      "derniereVue": "2026-12-16T16:20:12.711Z",
       "active": true
     },
     {
@@ -158,7 +158,7 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/10/maison-mulhouse-6abfa72c40ccf.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
-      "derniereVue": "2026-12-16T01:36:33.110Z",
+      "derniereVue": "2026-12-16T16:20:12.711Z",
       "active": true
     },
     {
@@ -224,7 +224,7 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/10/maison-mulhouse.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
-      "derniereVue": "2026-12-16T01:36:33.110Z",
+      "derniereVue": "2026-12-16T16:20:12.711Z",
       "active": true
     },
     {
@@ -242,7 +242,49 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/maison-molsheim.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-12-07T17:36:14.137Z",
-      "derniereVue": "2026-12-16T01:36:33.110Z",
+      "derniereVue": "2026-12-16T16:20:12.711Z",
+      "active": true
+    },
+    {
+      "id": "cir-colmar-metz-i5215l",
+      "source": "cir-colmar-metz",
+      "departement": "67",
+      "titre": "Appartement - Strasbourg",
+      "typeBien": "Appartement",
+      "commune": "Strasbourg",
+      "miseAPrix": 93000,
+      "dateVente": "2027-01-27T14:00",
+      "visites": [
+        "2027-01-14T09:30",
+        "2027-01-20T09:30"
+      ],
+      "occupation": "inconnu",
+      "surfaceM2": 35.7,
+      "lieuVente": "Etude de Maître Stéphane FAGOT, 26, rue Finkmatt, STRASBOURG (67000)",
+      "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/appartement-strasbourg.pdf",
+      "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
+      "premiereVue": "2026-12-16T16:20:12.711Z",
+      "derniereVue": "2026-12-16T16:20:12.711Z",
+      "active": true
+    },
+    {
+      "id": "cir-colmar-metz-11zf4pt",
+      "source": "cir-colmar-metz",
+      "departement": "67",
+      "titre": "Maison - Weyersheim",
+      "typeBien": "Maison",
+      "commune": "Weyersheim",
+      "adresse": "5 Rue des Oiseaux",
+      "miseAPrix": 200000,
+      "dateVente": "2027-01-27T14:30",
+      "visites": [],
+      "occupation": "inconnu",
+      "terrainM2": 553,
+      "lieuVente": "en l'étude de Maître Jérôme KNAEBEL, notaire associé, 115, Avenue de Strasbourg, 67170 BRUMATH",
+      "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/maison-weyersheim.pdf",
+      "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
+      "premiereVue": "2026-12-16T16:20:12.711Z",
+      "derniereVue": "2026-12-16T16:20:12.711Z",
       "active": true
     }
   ]
