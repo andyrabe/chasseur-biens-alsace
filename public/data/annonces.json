@@ -1,11 +1,11 @@
 {
-  "miseAJour": "2026-12-22T12:59:31.641Z",
+  "miseAJour": "2026-12-23T12:44:01.499Z",
   "sources": [
     {
       "nom": "Notaires Colmar-Metz (68)",
       "url": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "ok": true,
-      "nb": 3
+      "nb": 2
     },
     {
       "nom": "Notaires Colmar-Metz (67)",
@@ -87,7 +87,7 @@
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
       "derniereVue": "2026-12-22T12:59:31.641Z",
-      "active": true
+      "active": false
     },
     {
       "id": "cir-colmar-metz-rz8gny",
@@ -159,7 +159,7 @@
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
       "derniereVue": "2026-12-22T12:59:31.641Z",
-      "active": true
+      "active": false
     },
     {
       "id": "cir-colmar-metz-1tbus73",
@@ -225,7 +225,7 @@
       "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
       "premiereVue": "2026-10-20T21:16:51.967Z",
       "derniereVue": "2026-12-22T12:59:31.641Z",
-      "active": true
+      "active": false
     },
     {
       "id": "cir-colmar-metz-svv59r",
@@ -242,7 +242,52 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/maison-molsheim.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-12-07T17:36:14.137Z",
-      "derniereVue": "2026-12-22T12:59:31.641Z",
+      "derniereVue": "2026-12-23T12:44:01.499Z",
+      "active": true
+    },
+    {
+      "id": "cir-colmar-metz-rmdydt",
+      "source": "cir-colmar-metz",
+      "departement": "68",
+      "titre": "Appartement - Sierentz",
+      "typeBien": "Appartement",
+      "commune": "Sierentz",
+      "adresse": "50 Rue Rogg Haas",
+      "miseAPrix": 110000,
+      "dateVente": "2027-01-12T15:00",
+      "visites": [
+        "2027-01-05T09:00",
+        "2027-01-08T14:00"
+      ],
+      "occupation": "occupé",
+      "garantie": 22000,
+      "fraisForfaitPct": 10,
+      "lieuVente": "en l’office notarial Office notarial de la SCP Maître Rachel MEURLET-KOHLER et Maître Florence SPRINGINSFELD-SCHOEN, 4 rue de Vieux-Brisach 68300 SAINT-LOUIS",
+      "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/appartement-sierentz.pdf",
+      "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
+      "premiereVue": "2026-12-23T12:44:01.499Z",
+      "derniereVue": "2026-12-23T12:44:01.499Z",
+      "active": true
+    },
+    {
+      "id": "cir-colmar-metz-10lp5sd",
+      "source": "cir-colmar-metz",
+      "departement": "68",
+      "titre": "Maison - Bendorf",
+      "typeBien": "Maison",
+      "commune": "Bendorf",
+      "adresse": "1 Rue du Temple",
+      "miseAPrix": 80000,
+      "dateVente": "2027-01-22T14:30",
+      "visites": [],
+      "occupation": "inconnu",
+      "garantie": 16000,
+      "fraisForfaitPct": 10,
+      "lieuVente": "Office notarial SCP Maître Rachel MEURLET-KOHLER et Maître Florence SPRINGINSFELD-SCHOEN, 4 rue de Vieux-Brisach 68300 SAINT-LOUIS",
+      "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/maison-bendorf.pdf",
+      "pageUrl": "https://cir-colmar-metz.notaires.fr/haut-rhin",
+      "premiereVue": "2026-12-23T12:44:01.499Z",
+      "derniereVue": "2026-12-23T12:44:01.499Z",
       "active": true
     },
     {
@@ -264,7 +309,7 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/appartement-strasbourg.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-12-16T16:20:12.711Z",
-      "derniereVue": "2026-12-22T12:59:31.641Z",
+      "derniereVue": "2026-12-23T12:44:01.499Z",
       "active": true
     },
     {
@@ -284,7 +329,7 @@
       "pdfUrl": "https://cir-colmar-metz.notaires.fr/storage/file_manager_files/2026/12/maison-weyersheim.pdf",
       "pageUrl": "https://cir-colmar-metz.notaires.fr/bas-rhin",
       "premiereVue": "2026-12-16T16:20:12.711Z",
-      "derniereVue": "2026-12-22T12:59:31.641Z",
+      "derniereVue": "2026-12-23T12:44:01.499Z",
       "active": true
     }
   ]
